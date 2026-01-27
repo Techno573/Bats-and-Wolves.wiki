@@ -1,0 +1,4 @@
+Factions List
+
+* Vampire
+* Werewolf
