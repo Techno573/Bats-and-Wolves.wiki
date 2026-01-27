@@ -8,3 +8,7 @@
 * Raw Flesh
 
 Other Items may be found as easter eggs :)
+
+# Enchantments
+
+* Wolfsbane
