@@ -2,7 +2,7 @@
 Vampires are creatures of the night who are known mostly for transforming into wolf-like creatures during night time. Werewolves have increased speed, durability and strength compared to normal humans, but only as long as they are transformed. Even then, they can be defeated still.
 
 # Becoming a Werewolf
-In order to become a werewolf, you must be bitten by a Dire Wolf while having the Bad Omen effect. The best way of making this happen, is to explore the world with an Ominous Potion and looking for Wolves, since Dire Wolves spawn alongside normal Wolves. Once you've found a Dire Wolf, drink from the Ominous Bottle and let it hit you. If you do everything correctly, You will get a message above your hotbar confirming you've successfully turned into a werewolf.
+In order to become a werewolf, you must be bitten by a Dire Wolf while having the Bad Omen effect. The best way of making this happen, is to explore the world with an Ominous Potion and looking for Wolves, since Dire Wolves spawn alongside normal Wolves. Once you've found a Dire Wolf, drink from the Ominous Bottle and let the Dire Wolf hit you. If you do everything correctly, You will get a message above your hotbar confirming you've successfully turned into a werewolf.
 
 # Werewolf Traits
 * The attributes for movement speed, jump height, armor and damage are increased according to your level as a werewolf, but only while transformed.
