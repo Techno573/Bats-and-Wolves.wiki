@@ -1,7 +1,7 @@
 # Items List
 
 * [Coffins](https://github.com/Techno573/Bats-and-Wolves/wiki/Coffins)
-* Crucifixes
+* [Crucifixes](https://github.com/Techno573/Bats-and-Wolves/wiki/Crucifixes)
 * Holy Water Bottle
 * Blood Bottle
 * Human Heart
