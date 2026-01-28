@@ -2,7 +2,7 @@
 
 * [Coffins](https://github.com/Techno573/Bats-and-Wolves/wiki/Coffins)
 * [Crucifixes](https://github.com/Techno573/Bats-and-Wolves/wiki/Crucifixes)
-* Holy Water Bottle
+* [Holy Water Bottle](https://github.com/Techno573/Bats-and-Wolves/wiki/Holy-Water-Bottle)
 * Blood Bottle
 * Human Heart
 * Raw Flesh
