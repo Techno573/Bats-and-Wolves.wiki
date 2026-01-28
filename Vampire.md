@@ -10,7 +10,7 @@ In order to become a vampire, you must be bitten by a Vampire Bat while having t
 * Vampires are not affected by Poision or Regeneration
 * Vampires burn in the sun
 * Vampires can't sleep on normal beds. They can only sleep in coffins
-* Vampires can only feed on blood by hitting living passive mobs or players with an empty hand. Feeding on any other kind of food will make you throw up.
+* Vampires can only feed on blood by hitting living passive mobs or players with an empty hand or by drinking from Blood Bottles. Feeding on any other kind of food will make you throw up.
 * Vampires are considered undead mobs, so you are not attacked by any other undeads such as Zombies or Skeletons.
 
 # Leveling Up
