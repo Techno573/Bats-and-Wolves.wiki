@@ -11,4 +11,4 @@ Other Items may be found as easter eggs :)
 
 # Enchantments
 
-* Wolfsbane
+* [Wolfsbane](https://github.com/Techno573/Bats-and-Wolves/wiki/Wolfsbane)
