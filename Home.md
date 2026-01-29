@@ -6,4 +6,4 @@ This datapack aims to bring to minecraft the ability for players to become vampi
 # Download
 If you're looking to download this data pack, check these websites:
 * [Modrinth](https://modrinth.com/datapack/bats-and-wolves)
-* Curseforge
+* [Curseforge](https://curseforge.com/minecraft/data-packs/bats-and-wolves)
