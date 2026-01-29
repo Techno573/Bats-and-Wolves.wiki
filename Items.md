@@ -5,7 +5,7 @@
 * [Holy Water Bottle](https://github.com/Techno573/Bats-and-Wolves/wiki/Holy-Water-Bottle)
 * [Blood Bottle](https://github.com/Techno573/Bats-and-Wolves/wiki/Blood-Bottle)
 * [Raw Flesh](https://github.com/Techno573/Bats-and-Wolves/wiki/Raw-Flesh)
-* Human Heart
+* [Human Heart](https://github.com/Techno573/Bats-and-Wolves/wiki/Human-Heart)
 
 Other Items may be found as easter eggs :)
 
