@@ -8,6 +8,7 @@ In order to become a werewolf, you must be bitten by a Dire Wolf while having th
 * The attributes for movement speed, jump height, armor and damage are increased according to your level as a werewolf, but only while transformed.
 * Werewolves have constant Night Vision, and while transformed have Hunger II.
 * Werewolves will always transform at night, wich allows them to use their special skills
+* Transformed Werewolves can't wear armor. If they had any armor prior to the transformation, the armor will drop once transformed.
 * Werewolves will always transform back during daytime, wich means they can't use any of their special skills while the sun is out
 * Werewolves can only feed on the same food that can be fed to regular wolves and on Raw Flesh. Feeding on any other kind of food will make you throw up.
 * Werewolves are affected by weapons enchanted with the Wolfsbane enchantment.
